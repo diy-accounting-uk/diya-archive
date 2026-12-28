@@ -20,8 +20,7 @@ https://www.paypal.com/donate/?hosted_button_id=XTEQ73HM52QQW
 
 # Getting help with DIY Accounting
 
-Support for this archive is provided through GitHub. Start a discussion here: https://github.com/diy-accounting-uk/diya-archive/discussions or raise
-an issue here https://github.com/diy-accounting-uk/diya-archive/issues .
+Support for this archive is provided through GitHub. Raise an issue here: https://github.com/diy-accounting-uk/diya-archive/issues .
 
 ## Architecture
 
