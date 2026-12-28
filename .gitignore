@@ -1,0 +1,49 @@
+# Build output
+/target/
+/cdk-spreadsheets.out/
+/dependency-reduced-pom.xml
+
+# Node
+/node_modules/
+
+# Environments
+/.env
+
+# IntelliJ
+/.idea/
+
+# macOS
+**/.DS_Store
+**/._*
+
+# Claude Code local files
+.claude/settings.local.json
+CLAUDE.local.md
+
+# machine-local convenience symlinks to the skill docs, which really live at
+# .claude/skills/<name>/SKILL.md — recreate with `ln -s`, never commit
+
+# CDK output
+/cdk.out/
+
+# Generated diagrams
+*.drawio
+*.svg
+
+# Generated spreadsheets redirect function (built from redirects.toml by scripts/build-spreadsheets-redirects.cjs)
+web/spreadsheets.diyaccounting.co.uk/redirect-function.js
+
+# Generated data files (built by scripts)
+web/spreadsheets.diyaccounting.co.uk/public/catalogue.toml
+web/spreadsheets.diyaccounting.co.uk/public/sitemap.xml
+web/spreadsheets.diyaccounting.co.uk/public/knowledge-base.toml
+
+# Generated zip packages
+target/zips/
+
+# Symlink for local dev (points to target/zips/)
+web/spreadsheets.diyaccounting.co.uk/public/zips
+
+# Test output and reports
+web/spreadsheets.diyaccounting.co.uk/public/tests/
+*.log
